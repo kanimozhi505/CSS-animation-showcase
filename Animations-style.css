@@ -1,0 +1,100 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#EAF4FF,#E9E5FF,#E6F9F0);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    width:90%;
+    max-width:550px;
+    background:#fff;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.1);
+}
+
+h1{
+    text-align:center;
+    color:#4F46E5;
+    margin-bottom:25px;
+}
+
+.box{
+    margin-bottom:35px;
+    text-align:center;
+}
+
+h3{
+    margin-bottom:15px;
+    color:#334155;
+}
+
+
+.ball{
+    width:40px;
+    height:40px;
+    background:#3B82F6;
+    border-radius:50%;
+    margin:auto;
+    animation:bounce 1s infinite;
+}
+
+@keyframes bounce{
+    50%{
+        transform:translateY(-50px);
+    }
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    background:#8B5CF6;
+    color:#fff;
+    cursor:pointer;
+    animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+    50%{
+        transform:scale(1.1);
+    }
+}
+
+.progress{
+    width:100%;
+    height:15px;
+    background:#ddd;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.progress-fill{
+    width:0;
+    height:100%;
+    background:#10B981;
+    animation:load 3s infinite;
+}
+
+@keyframes load{
+    100%{
+        width:100%;
+    }
+}
+
+@media(max-width:600px){
+
+    .container{
+        padding:20px;
+    }
+
+}
